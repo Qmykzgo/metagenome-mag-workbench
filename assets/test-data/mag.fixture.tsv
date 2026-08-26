@@ -1,0 +1,2 @@
+sample	assembler	bin_id	assembly_status	coverage_status	binning_status	completeness_pct	contamination_pct	taxonomy_status	taxonomy_lineage	strain_heterogeneity	release_status	note
+community_fixture	metaspades	bin.001	STUB	STUB	STUB	STUB	STUB	STUB	UNRESOLVED	STUB	STUB	no biological MAG QC or taxonomy was performed

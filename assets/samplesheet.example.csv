@@ -1,0 +1,2 @@
+sample,reads1,reads2,long_reads,platform,genome_size,database_release,environment
+my_community,/data/my_community_R1.fastq.gz,/data/my_community_R2.fastq.gz,/data/my_community_ont.fastq.gz,illumina,unknown,gtdbtk-r220,production

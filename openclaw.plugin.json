@@ -1,0 +1,18 @@
+{
+  "id": "metagenome-mag-workbench",
+  "name": "Metagenome MAG Workbench",
+  "description": "Evidence-aware metagenome assembly, binning, MAG quality, and taxonomy workflow.",
+  "version": "0.1.0",
+  "skills": [
+    "skills/metagenome-mag-workbench"
+  ],
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  }
+}

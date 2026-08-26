@@ -1,0 +1,2 @@
+sample,reads1,reads2,long_reads,platform,genome_size,database_release,environment
+community_fixture,assets/test-data/short_R1.fastq,assets/test-data/short_R2.fastq,,illumina,unknown,declared_only,synthetic_test
